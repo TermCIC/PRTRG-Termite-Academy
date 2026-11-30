@@ -73,6 +73,7 @@ ul.plain li::before{content:"";position:absolute;left:0;top:.55em;width:.4rem;he
 /* ---------- day timeline ---------- */
 .tl{display:grid;grid-template-columns:5.5rem 1fr;gap:0 1.1rem;font-size:.86rem}
 .tl>div{padding:.42rem 0;border-bottom:1px solid var(--line)}
+.tl.tight>div{padding:.28rem 0}
 .tl .t{font-family:var(--f-display);font-weight:700;color:var(--blue);font-variant-numeric:tabular-nums}
 .tl .s strong{font-family:var(--f-display);font-weight:600;color:var(--ink)}
 .tl .s span{color:var(--muted)}
@@ -326,7 +327,7 @@ tr.pick td,tr.pick th{background:var(--blue-soft)}
     <table>
       <thead><tr><th>Day</th><th>What happens</th><th>Where</th><th>What participants come away with</th></tr></thead>
       <tbody>
-        <tr><td><strong>Day 1</strong><br>Tue</td><td>Lectures, then the welcome dinner</td><td>CMU Faculty of Agriculture</td><td>Seven 45-minute sessions: biology, diversity, evolution, urban problems, inspection, local taxonomy, termite-mushroom diversity</td></tr>
+        <tr><td><strong>Day 1</strong><br>Tue</td><td>Lectures, then the welcome dinner</td><td>CMU Faculty of Agriculture</td><td>Five 15-minute lectures, then short talks by non-student participants</td></tr>
         <tr><td><strong>Day 2</strong><br>Wed</td><td>Field survey, class, light trap</td><td>Pa Pae, Mae Taeng</td><td>Forest sampling, the collecting and identification class, then dispersal flights at dusk</td></tr>
         <tr><td><strong>Day 3</strong><br>Thu</td><td>Control training, then the farewell party</td><td>A pest control company, then CMU</td><td>Equipment, methods and precautions, baiting, outdoor injection, and the underground pipe run</td></tr>
       </tbody>
@@ -341,25 +342,25 @@ tr.pick td,tr.pick th{background:var(--blue-soft)}
   <div class="slide-head"><span class="kicker">07 &mdash; Day 1</span><span class="slide-no">08</span></div>
   <h2 class="tight">Day 1 &mdash; lectures at CMU</h2>
   <div class="body">
-    <div class="tl">
+    <div class="tl tight">
       <div class="t">08:30</div><div class="s"><strong>Registration and coffee</strong> <span>&middot; participants make their own way to CMU Faculty of Agriculture</span></div>
       <div class="t">09:00</div><div class="s"><strong>Opening ceremony</strong> <span>&middot; Welcome by Assoc. Prof. Dr. Ratchadawan Cheewangkoon, Head of Department; PRTRG and CMU</span></div>
-      <div class="t">09:30</div><div class="s"><strong>1 &middot; Termite biology, castes and colony life</strong></div>
-      <div class="t">10:30</div><div class="s"><strong>2 &middot; Termite diversity of the Pacific Rim</strong> <span>&middot; Prof. Thomas Bourguignon</span></div>
-      <div class="t">11:15</div><div class="s"><strong>3 &middot; Evolution, genomics and gut symbionts</strong> <span>&middot; Prof. Thomas Bourguignon</span></div>
+      <div class="t">09:30</div><div class="s"><strong>Termite diversity and evolution of the Pacific Rim</strong> <span>&middot; Prof. Thomas Bourguignon</span></div>
+      <div class="t">09:45</div><div class="s"><strong>Urban termite problems, inspection and monitoring</strong> <span>&middot; Dist. Prof. Hou-Feng Li</span></div>
+      <div class="t">10:00</div><div class="s"><strong>Smart termite control</strong> <span>&middot; Prof. Dayu Zhang</span></div>
+      <div class="t">10:15</div><div class="s"><strong>Local termite taxonomy and identification</strong> <span>&middot; Asst. Prof. Dr. Chun-I Chiu</span></div>
+      <div class="t">10:30</div><div class="s"><strong>Diversity of termite mushrooms in Thailand</strong> <span>&middot; Dr. Ishika Bera</span></div>
+      <div class="t">10:45</div><div class="s"><strong>Coffee</strong></div>
+      <div class="t">11:00</div><div class="s"><strong>Short talks</strong> <span>&middot; non-student participants</span></div>
       <div class="t">12:00</div><div class="s"><strong>Lunch</strong></div>
-      <div class="t">13:00</div><div class="s"><strong>4 &middot; Urban termite problems</strong> <span>&middot; Dist. Prof. Hou-Feng Li</span></div>
-      <div class="t">13:45</div><div class="s"><strong>5 &middot; Inspection and monitoring</strong> <span>&middot; Dist. Prof. Hou-Feng Li</span></div>
-      <div class="t">14:45</div><div class="s"><strong>6 &middot; Local termite taxonomy and identification</strong> <span>&middot; Asst. Prof. Dr. Chun-I Chiu</span></div>
-      <div class="t">15:30</div><div class="s"><strong>7 &middot; Diversity of termite mushrooms in Thailand</strong> <span>&middot; Dr. Ishika Bera</span></div>
+      <div class="t">13:00</div><div class="s"><strong>Afternoon programme</strong> <span>&middot; to be confirmed</span></div>
       <div class="t">16:15</div><div class="s"><strong>Day 2 briefing</strong> <span>&middot; 15 minutes: what to bring, 08:00 departure</span></div>
       <div class="t">16:45</div><div class="s"><strong>Minibuses to Galae Restaurant</strong></div>
       <div class="t">19:00</div><div class="s"><strong>Welcome dinner</strong> <span>&middot; Galae Restaurant, THB 300 a head</span></div>
       <div class="t">21:00</div><div class="s"><strong>Minibuses to Mae Hia</strong> <span>&middot; first check-in, rooms allocated</span></div>
     </div>
-    <div class="callout ok">Coffee at 10:15 and 14:30.</div>
   </div>
-  <div class="foot"><span>Pack your field kit tonight</span></div>
+  <div class="foot"><span>Lectures of 15 minutes each</span><span>Pack your field kit tonight</span></div>
 </section>
 
 <!-- 7 DAY 2 -->
@@ -540,7 +541,7 @@ tr.pick td,tr.pick th{background:var(--blue-soft)}
         <p>Termite and cockroach evolution, diversity, and symbiotic microbes.</p></div>
       <div class="card"><h3>Prof. Dayu Zhang</h3>
         <p class="unit">Zhejiang A&amp;F University, China</p>
-        <p>Green control, insecticide resistance, environmental toxicology, insect genomics.</p></div>
+        <p>Green control, insecticide resistance, environmental toxicology, insect genomics. Day 1: smart termite control.</p></div>
       <div class="card"><h3>Dist. Prof. Hou-Feng Li</h3>
         <p class="unit">NCHU, Taiwan · President of PRTRG</p>
         <p>Urban entomology, building and household termite problems, control practice.</p></div>

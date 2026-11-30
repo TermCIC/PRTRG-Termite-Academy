@@ -196,6 +196,10 @@ Email sent to Dr. Kevin D. Hyde asking to use the Mushroom Research Center on We
 
 **Reply, 16 November 2026.** Kevin D. Hyde agreed ("Yes, it is ok") and asked that arrangements go through Snack (Rawisara Ano, <anorawisara@gmail.com>); Ishika Bera copied. The Mushroom Research Center is a co-organiser and the site is free. Dashboard line set to THB 0.
 
+## Day 1 Compressed, 30 November 2026
+
+Each lecturer has 15 minutes. Dayu Zhang takes smart termite control. Morning order: Bourguignon (diversity and evolution), Hou-Feng Li (urban problems, inspection and monitoring), Dayu Zhang (smart termite control), Chiu (local taxonomy and identification), Bera (termite mushrooms), then coffee and short talks by non-student participants from 11:00. Afternoon to be decided. NPMA added as co-organiser the same day.
+
 ## Registration Form Content and Accommodation, 24 November 2026
 
 Hor Kok Pheng asked for the registration form content; field list sent. Accommodation:
