@@ -196,6 +196,10 @@ Email sent to Dr. Kevin D. Hyde asking to use the Mushroom Research Center on We
 
 **Reply, 16 November 2026.** Kevin D. Hyde agreed ("Yes, it is ok") and asked that arrangements go through Snack (Rawisara Ano, <anorawisara@gmail.com>); Ishika Bera copied. The Mushroom Research Center is a co-organiser and the site is free. Dashboard line set to THB 0.
 
+## Day 3 Format Settled with NPMA, 30 November 2026
+
+The PCO said there is little to see at a company office; the equipment is all on the service vehicles. Day 3 is therefore a ride-along: participants travel in groups with PCO teams to termite jobs in Chiang Mai city and see damage inspection, monitoring, soil and wood injection, and bait stations. This replaces the company visit, equipment class and field observation format of 23 November. NPMA is a co-organiser. The discussion page has been removed.
+
 ## Day 1 Compressed, 30 November 2026
 
 Each lecturer has 15 minutes. Dayu Zhang takes smart termite control. Morning order: Bourguignon (diversity and evolution), Hou-Feng Li (urban problems, inspection and monitoring), Dayu Zhang (smart termite control), Chiu (local taxonomy and identification), Bera (termite mushrooms), then coffee and short talks by non-student participants from 11:00. Afternoon to be decided. NPMA added as co-organiser the same day.
@@ -209,7 +213,7 @@ Hor Kok Pheng asked for the registration form content; field list sent. Accommod
 
 ## Day 3 Format and Budget, 23 November 2026
 
-Discussed with NPMA. Day 3 has three parts: a visit to a large Chiang Mai PCO company (Rentokil or Unipest), an equipment class, and an outdoor field observation. One company is enough for the indoor parts; the outdoor observation can be with a different company. Day 3 budget set at THB 30,000. Discussion page: Termite_Academy_NPMA_Discussion.html.
+Discussed with NPMA. Day 3 has three parts: a visit to a large Chiang Mai PCO company (Rentokil or Unipest), an equipment class, and an outdoor field observation. One company is enough for the indoor parts; the outdoor observation can be with a different company. Day 3 budget set at THB 30,000. Superseded on 30 November 2026 by the ride-along format.
 
 ## Day 3 Trainer Changed to NPMA, 15 November 2026
 
