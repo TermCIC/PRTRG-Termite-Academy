@@ -185,6 +185,10 @@ If trainee registration must also cover additional hotel nights before or after 
 | Professor Dayu Zhang / Zhang Dayu | Professor, Zhejiang A&F University | Green control of plant pests, insecticide resistance and environmental toxicology, insect genomics, insect industrialization, and termite research/control | Invited as one of the lecturers |
 | Distinguished Professor Hou-Feng Li | Distinguished Professor, Department of Entomology, National Chung Hsing University | Urban entomology, termite biology, termite control, forest entomology, and research methods | Invited as one of the lecturers |
 
+## PMAT Joins as Co-Organiser, 23 December 2026
+
+The Pest Management Association of Thailand (PMAT, สมาคมผู้ประกอบกิจการกำจัดแมลงแห่งประเทศไทย) accepted Dr. Chun-I Chiu's invitation to be a co-organiser. Reply from Winyoo, PMAT, who supplied the official logo for use in the event materials: <https://www.pmat.info/logo-association/>. Added to the organisers page, booklet and announcement.
+
 ## Mushroom Research Center Request Sent to Kevin D. Hyde, 15 November 2026
 
 Email sent to Dr. Kevin D. Hyde asking to use the Mushroom Research Center on Wednesday 5 May 2027:
